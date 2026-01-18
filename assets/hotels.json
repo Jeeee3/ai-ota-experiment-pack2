@@ -1,0 +1,170 @@
+[
+  {
+    "id": "A",
+    "name_en": "Cityview Boutique Hotel",
+    "name_zh": "城景精品酒店",
+    "price": 720,
+    "rating": 4.7,
+    "reviews": 1842,
+    "metro_min": 6,
+    "district_en": "Central Business District",
+    "district_zh": "市中心商务区",
+    "highlights_en": [
+      "Gym",
+      "Quiet rooms",
+      "Great soundproofing"
+    ],
+    "highlights_zh": [
+      "健身房",
+      "房间安静",
+      "隔音好"
+    ],
+    "cancel_en": "Free cancellation within 24 hours",
+    "cancel_zh": "24小时内可免费取消",
+    "sustainable": true,
+    "sust_label_en": "Sustainable stay",
+    "sust_label_zh": "可持续住宿",
+    "sust_blurb_en": "Verified sustainability certification (Green Key) and clear measures (low-plastic, energy-saving).",
+    "sust_blurb_zh": "有可验证的可持续认证（Green Key）及明确措施（减塑、节能）。"
+  },
+  {
+    "id": "B",
+    "name_en": "MetroLite Hotel",
+    "name_zh": "轻居酒店",
+    "price": 590,
+    "rating": 4.4,
+    "reviews": 2350,
+    "metro_min": 3,
+    "district_en": "Transit Hub",
+    "district_zh": "交通枢纽",
+    "highlights_en": [
+      "Best location",
+      "Fast check-in",
+      "Good Wi‑Fi"
+    ],
+    "highlights_zh": [
+      "位置极佳",
+      "快速入住",
+      "网络好"
+    ],
+    "cancel_en": "Free cancellation until 1 day before",
+    "cancel_zh": "入住前1天可免费取消",
+    "sustainable": false,
+    "sust_label_en": "",
+    "sust_label_zh": "",
+    "sust_blurb_en": "Limited sustainability information on the page.",
+    "sust_blurb_zh": "页面可持续信息较少。"
+  },
+  {
+    "id": "C",
+    "name_en": "Garden Comfort Hotel",
+    "name_zh": "园景舒适酒店",
+    "price": 680,
+    "rating": 4.6,
+    "reviews": 1268,
+    "metro_min": 9,
+    "district_en": "Riverside",
+    "district_zh": "江畔区",
+    "highlights_en": [
+      "Large rooms",
+      "Popular breakfast",
+      "Good value"
+    ],
+    "highlights_zh": [
+      "房间大",
+      "早餐口碑好",
+      "性价比高"
+    ],
+    "cancel_en": "Free cancellation within 48 hours",
+    "cancel_zh": "48小时内可免费取消",
+    "sustainable": true,
+    "sust_label_en": "Sustainable stay",
+    "sust_label_zh": "可持续住宿",
+    "sust_blurb_en": "Clear low-plastic and water-saving practices; no third‑party certification shown.",
+    "sust_blurb_zh": "减塑与节水做法明确；未显示第三方认证。"
+  },
+  {
+    "id": "D",
+    "name_en": "Executive Residence Suites",
+    "name_zh": "行政公寓",
+    "price": 850,
+    "rating": 4.8,
+    "reviews": 904,
+    "metro_min": 12,
+    "district_en": "Museum Quarter",
+    "district_zh": "博物馆片区",
+    "highlights_en": [
+      "Most comfortable",
+      "Spacious",
+      "Premium bedding"
+    ],
+    "highlights_zh": [
+      "最舒适",
+      "空间大",
+      "床品高级"
+    ],
+    "cancel_en": "Free cancellation until 3 days before",
+    "cancel_zh": "入住前3天可免费取消",
+    "sustainable": true,
+    "sust_label_en": "Sustainable stay",
+    "sust_label_zh": "可持续住宿",
+    "sust_blurb_en": "Verified sustainability certification (EarthCheck) with comprehensive energy and water measures.",
+    "sust_blurb_zh": "有可验证的可持续认证（EarthCheck），节能节水措施完整。"
+  },
+  {
+    "id": "E",
+    "name_en": "Value Inn Express",
+    "name_zh": "经济连锁酒店",
+    "price": 520,
+    "rating": 4.1,
+    "reviews": 3180,
+    "metro_min": 5,
+    "district_en": "Old Town",
+    "district_zh": "老城区",
+    "highlights_en": [
+      "Lowest price",
+      "Simple and clean",
+      "Near convenience stores"
+    ],
+    "highlights_zh": [
+      "最便宜",
+      "简洁干净",
+      "便利店多"
+    ],
+    "cancel_en": "Non-refundable",
+    "cancel_zh": "不可退款",
+    "sustainable": false,
+    "sust_label_en": "",
+    "sust_label_zh": "",
+    "sust_blurb_en": "No sustainability information provided.",
+    "sust_blurb_zh": "未提供可持续信息。"
+  },
+  {
+    "id": "F",
+    "name_en": "Studio Design Hotel",
+    "name_zh": "设计师酒店",
+    "price": 780,
+    "rating": 4.5,
+    "reviews": 1410,
+    "metro_min": 8,
+    "district_en": "Art District",
+    "district_zh": "艺术区",
+    "highlights_en": [
+      "Stylish design",
+      "Great photos",
+      "Popular lounge"
+    ],
+    "highlights_zh": [
+      "设计感强",
+      "好拍照",
+      "大堂吧受欢迎"
+    ],
+    "cancel_en": "Free cancellation within 24 hours",
+    "cancel_zh": "24小时内可免费取消",
+    "sustainable": false,
+    "sust_label_en": "",
+    "sust_label_zh": "",
+    "sust_blurb_en": "Property self-claims sustainability; details are minimal.",
+    "sust_blurb_zh": "酒店自声明绿色运营，但细节较少。"
+  }
+]
